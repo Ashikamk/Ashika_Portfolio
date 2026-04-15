@@ -10,6 +10,23 @@ export default function Projects() {
       <div className="projects-grid">
 
         <div className="project-card">
+          <h3>Messenger Website</h3>
+          <p>
+           Designed chat application with Admin/User login , individual/group messaging and integrated video call system
+            using ASP.NET Core MVC, C#, Entity Framework, and MySQL. 
+          </p>
+          <div className="project-links">
+            <a
+              href="https://github.com/Ashikamk/Messenger_Website"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Source Code
+            </a>
+          </div>
+        </div>
+
+        <div className="project-card">
           <h3>My Portfolio</h3>
           <p>
             Designed and developed a responsive portfolio website using React to showcase my projects, technical skills, and resume with an interactive user interface. 
