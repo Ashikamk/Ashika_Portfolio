@@ -23,6 +23,30 @@ export default function Experience() {
         <div className="container right">
           <div className="content">
             <div className="tag">
+              <h2>Globify Software Solutions</h2>
+            </div>
+            <div className="desc">
+              <h3>.Net Developer</h3>
+              <p>June 2026</p>
+            </div>
+          </div>
+        </div>
+
+        <div className="container left">
+          <div className="content">
+            <div className="tag">
+              <h2>Globify Software Solutions</h2>
+            </div>
+            <div className="desc">
+              <h3>Asp .Net Developer | Internship</h3>
+              <p>February 2026</p>
+            </div>
+          </div>
+        </div>
+
+        <div className="container right">
+          <div className="content">
+            <div className="tag">
               <h2>Scope India</h2>
             </div>
             <div className="desc">

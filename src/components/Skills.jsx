@@ -16,6 +16,7 @@ export default function Skills() {
     { name: "C#", icon: "https://img.icons8.com/color/48/c-sharp-logo.png" },
     { name: "ASP.Net Core", icon: "https://img.icons8.com/color/48/asp.png" },
     { name: "Figma", icon: "https://img.icons8.com/color/48/figma--v1.png" },
+    { name: "Postman", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" },
     {
       name: "Photoshop",
       icon: "https://img.icons8.com/color/48/adobe-photoshop--v1.png",
