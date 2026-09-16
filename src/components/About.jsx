@@ -30,7 +30,7 @@ export default function About() {
 
           <div className="resumebtn">
             <a
-              href={process.env.PUBLIC_URL + "/assets/Resume/Ashika_Resume.pdf"}
+              href={process.env.PUBLIC_URL + "/assets/Resume/Ashika-Resume.pdf"}
               target="_blank"
               rel="noreferrer"
               className="btn"
